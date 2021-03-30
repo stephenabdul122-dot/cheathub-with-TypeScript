@@ -18,3 +18,5 @@ RUN python -m pip install -r requirements.txt
 
 WORKDIR /app
 ADD . /app
+
+# docker build . -t israelias/ch-backend
